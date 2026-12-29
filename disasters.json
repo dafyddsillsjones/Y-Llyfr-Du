@@ -181,7 +181,7 @@
     "2026-12-20": "uOXHiAm53HE",
     "2026-12-21": "LP8VjgrvmFo"
   },
-  "checked": "2026-12-29T01:49:55.890746+00:00",
+  "checked": "2026-12-29T23:31:38.631941+00:00",
   "sources": [
     {
       "name": "Premier League",
@@ -221,12 +221,12 @@
     }
   ],
   "news": {
-    "checked": "2026-12-29T01:49:47.363462+00:00",
+    "checked": "2026-12-29T23:31:28.456873+00:00",
     "sources": [
       {
         "team": 0,
         "ok": true,
-        "count": 61
+        "count": 70
       },
       {
         "team": 1,
@@ -236,32 +236,161 @@
       {
         "team": 2,
         "ok": true,
-        "count": 26
+        "count": 33
       },
       {
         "team": 3,
-        "ok": true,
-        "count": 35
+        "ok": false,
+        "count": 12,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "team": 4,
         "ok": true,
-        "count": 18
+        "count": 5
       },
       {
         "team": 5,
         "ok": true,
-        "count": 35
+        "count": 40
       }
     ],
     "items": [
       {
+        "team": 0,
+        "category": "general",
+        "title": "Tottenham 1-1 Brighton: Spurs on the up but De Zerbi must solve obvious striker flaw",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zLVZzeC1lNlNZeTlNbV9kZ3Zzanl0SlRvOXdJRHpnNXF3Umdyc1ZiejFobkhlOGVsYWdSbWF2SlpWenY0NWdsZ095TzFDbVg4dWUydFkyaGJ4eWg4YWJCS3lLV1RRY2xaQW1Z?oc=5",
+        "published": "2026-12-29T23:23:18+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Tottenham Hotspur 1-1 Brighton & Hove Albion: Roberto De Zerbi post-match interview",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZQ0dfaDlMb1YwV2JtSWRfZWg0X0VLMExBOUJHOU5YeEdmSURnVlVLOVllZXVRVXVjdzY4SUlaVlpKWkJlSXBjU1Z0MkZmM0ZSV0xHZHVKNW01NkZnWkFNSndmY1J6TS1u?oc=5",
+        "published": "2026-12-29T23:19:06+00:00"
+      },
+      {
         "team": 2,
         "category": "general",
-        "title": "Where to watch Wrexham today? Live stream & TV channel for upcoming games",
+        "title": "Wrexham 0-1 Blackburn: Andri Gudjohnsen heads in second-half winner for Rovers",
+        "source": "Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2tVSlZNWFprNHdPX09Hb3V0MlBMazhWcm4tQWFNUWFPaDRodE9oRTM4R0hRb3hLcVZydXlkcXlLTEhtRG4yejZMVllpR25USk1hSDl1cGJkdElOVk9FOS1hQVVaNTdZUXpfNy03WHN4aU9WR1BTOUhYYXQwc19FZGxZQUZDa0xvRF91Q25xVXNLMmkzZTVnSG5XNVVPUmU3LXRNb1V0QlNTMkdMM3FCSkhCS2lqQ0dzTmxXakpjVGNVTS1v?oc=5",
+        "published": "2026-12-29T22:58:36+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Spurs 1-1 Brighton | Roberto’s verdict",
+        "source": "Tottenham Hotspur",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVI0eWVqVV91TDE5T1hYQ2Nydk9pWWNwZnViVkZWYlNlZ0lnaEJtRmdveWIzZjNielRxTDBxMDctVVFxc1NqLU82VmxlNkpTNW9GdE1hUmRoZjBhZi1VRjFOejhwdFJyb1dPY0oyTlRGVWx6ZUhGMVY2QWk1RF9TZm0xZFg3MnhI?oc=5",
+        "published": "2026-12-29T22:58:34+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+        "source": "The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVc4cHpmendIamkxRDFWMTI4eHpHajBleW5KQ2ppZnMwMHNyMVpKVGhOYTE5bWZ4TGxZQXZ5SnB6Tjhhb0x1WXVSTWVFb29NMGxxdXlGWXpSQ0JiSm9uQWpxeER4MTBnWWpsbzZJeU1zcTJfOXVBa0JXUmJ0NUtlSEVoSjdnckpCMVFvMmRGNC1IRVZSS1dmaW5Obw?oc=5",
+        "published": "2026-12-29T22:57:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Tottenham team confirmed vs Brighton - Tonali, Kudus and Udogie absences explained",
+        "source": "Football London",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGhqVXI2WGQ3dmpoMnpJTERJU3F6bnp5OXZyWFJIVjNlUlFVNlg5OTBvaVZCY1R0WUpqaUpWOWNUM3gzRlNLeHlFMGt6VXlZc0NRZGNoNnpQMWVVbHpsOWp1a2VnVmNiUW92NDhMSWpwRmFhZVJiM3kySXJmcEdkN2RxRGNOc1NhQVRpRnBQbThoZWxmZlZYWV9EckZiYkVfcExRRTRwNHg5SE1KZ1k5Mw?oc=5",
+        "published": "2026-12-29T21:41:13+00:00"
+      },
+      {
+        "team": 2,
+        "category": "bad",
+        "title": "Wrexham’s January Transfer Plans Could Change After Blackburn Defeat",
+        "source": "Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlB3SERlZ0l2UXdvSXBMbW9iTXVPYkZvd1Z5MTNVeUxwMTN1ZjBKQ0hib21HbF9LeUw1SVUwQVEyRTJpZS1yYkxRNl92RDFzVERlYnBZQUhDZjhXUFJCcWFuQ2JvaDZqZjFOYU4yQ0JSOE5xUXd0LTVvWWdGQmdmOGdRZkk4Z3U2eU5F?oc=5",
+        "published": "2026-12-29T20:35:39+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "Wrexham 0-1 Blackburn Rovers - Championship highlights",
+        "source": "Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05qLUUyQXBUem4waDR1T2JMeHlWdExUWm1Wbndic2lsVWV4Zkp4ZmFVS2lTcVBnT1gxc2ZiME5wRDE2RjB6ejE5UHVxTGFTLWFTMEtYNE9qZHB4d2F0VllIdjdyWk52UEQ0WV9JOGlZLS1RV1ROYXhXZUxZRjB6UnNiaHB2STE4YmhBRnJHTHNJX3Nzc2JieVNid1VJQXBxYkxFZw?oc=5",
+        "published": "2026-12-29T20:04:33+00:00"
+      },
+      {
+        "team": 2,
+        "category": "bad",
+        "title": "Wrexham's Nathan Broadhead sent off for reckless challenge on Blackburn's Yuri Ribeiro",
+        "source": "Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFBtMWdSVEt5ZGVieEFoc1dHeGw4eEF4TWxQZ1VWbjVncjJsaGd0ZExYY0pNaGdjeEdkRkxXcTJOV01EM1BvTjFwalJJbG5uNWVkc1dsYWR5TTZNUGpOeURHQkJBSXVpOG43VExsUjAzWWRjOGtrSGd4Ymo3MjhHcDRDTGttbmxYZjJyanpNUUY2UHhvem1SSFctR214a3h5UmJ1eHdLbVJHTE1CYTVxdmZfc1N3LXJJN1VpVGJ4Y1NIeEFqSFA4d3ptalQzMG8?oc=5",
+        "published": "2026-12-29T20:00:50+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "Andri Gudjohnsen heads Blackburn Rovers into the lead against Wrexham",
+        "source": "Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTNJLUlJMlJISWZ0YlMxMWJQbmtEUkUtZGNoWmxWN3ZPRFd5S3lhakNldDRUOU5jVjRSbkFsZDY3ckRXX3RDTWVmR29jd1pUQmtXWDZGcjZsQnpxb0VJZVZpSFRUblprZWlmbUkycDVheHZkU1o2TEFET3JVa3pJTUI4RkhVSXVxNWJrT2pEbUJFcDdRbnI4SV9vTi1MRy05djJ1NjI0S0ZpVTlmTFdaWFNhRkJaQnhGUG40?oc=5",
+        "published": "2026-12-29T20:00:50+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Triple Spurs injury blow as De Zerbi explains absences vs Brighton",
+        "source": "London Evening Standard",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGNvTUpqRzlfSzcya3dpUW85dEF6b2ZDQlprZ09qSlQ5SWFSbU1VNzdwWFZiUU5Hckd2ZElscjFoX1ZJTEtVeDFTLXA1b0xWa0NmV0pkOEdQQzFWSVpaZ0pyVDdpbk9KSXRhcDZxd05Ddzl1cG5ONFRDckVjanJaX3RFNFAyMldBZHljaUVHSk45Yi14dXJmdUpLOU41dWdy?oc=5",
+        "published": "2026-12-29T19:00:45+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "Watch Wrexham vs Blackburn Rovers live today: Who is broadcasting the match on TV and via live stream?",
         "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzZiRHVRVW1jdEFsb25BRWExZzhIeVR1SE9wdHZEWndMRzV5UFVRb2xXWFg0N0prMHhUWE9EeHl5ajBVU3VrX1Fzd3d0MnF5bXMyUHlLX1F2V2NHb1RHRUcwREtPRF9yU21WeG4ycjBQNE5BcFpXVGF4aUp1MXI1OWxqOFM2UXlCZjZsd01KSQ?oc=5",
-        "published": "2026-12-28T20:49:45+00:00"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTFwZk9aLWJnN0hJVk1JSWJIaGxScXVvV29EekNUQS1yZGlfNEhLUUoxYkxRSWFNczRHT1ZlcU1tdUZfYUtweGxnQkZwcTJnVTN4MndsR0VrWU55QnlJODdQMU5sM0RLdTBoYmdjaFduUTNCQ1Ewbk1KZk5ZTHpTdk0wNWJjcUxtU3FmcGRkcE9iZFY1R2IyYXlGQ1B2eVBwN3BYZk1aX3NPVzZ2UzlSYUlmdzltQQ?oc=5",
+        "published": "2026-12-29T18:37:03+00:00"
+      },
+      {
+        "team": 5,
+        "category": "general",
+        "title": "Jobe Bellingham is Dortmund's treasure: English giants move to avoid a Real Madrid repeat",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXFReW9vVzVxeU5XQ3ppYUliUTNEMC1hSHFRQ1FjSGp6ek0zYVJveF9OZHBLMjcxaF9BUWZCeGZ1M2xzeTFHUFFLLXdocEU4ZE1VUTlDVnJRbmgxWFJQSWpoWU1BczBadm5fWjYwNUdmcDdSS3Y5TWgzV2MyQ1FHeHZzb1J5cFJXZThLRkdxNy0ycUhoUnd5Rl9HajZQamJJRzhjVmFJamRWYkpNbkg2dGxjTXFiOE9nTllqc2J3SWtsbVdEZ0FoY0VYaWNmUUlrVk1R?oc=5",
+        "published": "2026-12-29T16:15:31+00:00"
+      },
+      {
+        "team": 5,
+        "category": "general",
+        "title": "BVB: €22m windfall from Yan Couto coming sooner than expected?",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJFWnBzOEVXX19oRGRGaEdsbFo0bFE3VGFQSWhoRDJsTzJEU2lpSUNHRHk4NTA4N2tQNE1uSms0WFQ0UExkVXFEeWZRQ2FMeGp2Nm41V1gtZ0MwRG9IN2Z4MG0yM0E5cU1pbEdPTUlOTm00ejNYY21iY2JnS25Oa2RaUDRjREg1WDdQNXdkU0N2RDFQOXk2aFc1SGUtcWtZT3J2Qkk1cHN3VGZrTGROSw?oc=5",
+        "published": "2026-12-29T10:46:55+00:00"
+      },
+      {
+        "team": 5,
+        "category": "general",
+        "title": "Real Madrid identify €45m-rated Borussia Dortmund defender as potential summer signing – report",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGExZ2Z5YmNpM2FoMTNDOFhtWEJHSi05bkhBQXBzdFFEbVppSTNUN3BHU2N6dGd1NkxDellZODEtNUhOdm44ZWJLclRWY1VVeUNSdXpEZkVmNEZUeUlSSDB0eXlJTjVxaHJwWVpnYi1BUG9tdDRUMk0wTWZFREh5X3Q4ZG4zT2diYUN2MF8taw?oc=5",
+        "published": "2026-12-29T09:11:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "general",
+        "title": "Dortmund defender set for €25m exit?",
+        "source": "Bulinews",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5bGEtR3ZGVnBENkdVVjVLTVBMQmhPNVNCYV9tLTlMcFozd3lYaEpDelhyczZQTGR4Wkk0eHB0Ukt2dEdreTlXMzhFU3NYZlNTVzE3WjVaUTJmd1J4YndnVVdMcFpTUQ?oc=5",
+        "published": "2026-12-29T08:44:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Spurs injury update: Marmoush, Tosin and Mudryk latest return dates",
+        "source": "London Evening Standard",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkpFS0RLUHlQWUJsSmlQc2t1T2ozYzNCT1M5a1pNb0VudHloT0FNV2RubDdLMGFDeHRFUHRma2VFeWxsWlhndmJ4N2t3QUczY2pONGw1U0hSSW9Sb29xOEtQM2ZXeExaMHFndG1pWUJPUnREcFJvN3JxNFhHZnJZZDdDeEtUaTd4UXFaTG5lbVpwckh4dUNGOTd3N0FPM3lWYzFiZE51aGVDX2YzaHBMcHBYU25MRExISFRxYTNVYkF5NkdY?oc=5",
+        "published": "2026-12-29T05:42:58+00:00"
       },
       {
         "team": 0,
@@ -280,14 +409,6 @@
         "published": "2026-12-28T19:22:39+00:00"
       },
       {
-        "team": 5,
-        "category": "general",
-        "title": "Dortmund linked with January move for Liverpool's Frimpong",
-        "source": "Bulinews",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2cUZnZkhvRldPTUE3d0NpenpmS21jQkRvRWJvaG5kdmNUdGJwem11R0FSUUQ0elc3U3Jxc3U0Uy1oVC1NaUhDRFp0NDJPYkxoT1hJOG5tRUtZVlk0RkZ4dU9JQmRPV0JlUU9zSmpHRXJERExjYU15UDRPdE4?oc=5",
-        "published": "2026-12-28T19:22:00+00:00"
-      },
-      {
         "team": 3,
         "category": "general",
         "title": "Mastantuono idea for Napoli and Real Madrid after Fiorentina tension",
@@ -296,60 +417,12 @@
         "published": "2026-12-28T18:26:39+00:00"
       },
       {
-        "team": 0,
-        "category": "general",
-        "title": "Spurs vs Brighton | How to watch, team news, kit colours, key information",
-        "source": "Tottenham Hotspur",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzQ5X0tUVHkxMHpQTzNrYW9pMTJzcl9BaHd5aTZhSUgxdlNwMXVKY1AzTXJjalFFSDFYUHFnby0zek9oeGs1dnBzeXVSTGZtVzh6dHFqUzVGalB6LUFKUkI5QmhGdXlyQzU4NUMtOHZJNUhhcDhTTHhZcWwzWW40R3B1VTFLWDU4WmxESUQzZ3ZYR2p0WEV3MmFJUzlLb09yMS1DVkh4d3dIaHN3UnVuOXZkMEY?oc=5",
-        "published": "2026-12-28T18:02:00+00:00"
-      },
-      {
-        "team": 0,
-        "category": "general",
-        "title": "Roberto De Zerbi reveals new double Tottenham transfer update after talks held",
-        "source": "London Evening Standard",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkNubmttY0VhV0R5ZGhCbG82Qkh3aEl3OG5FOXhGaGk0QmFhTHlDX1lhTTliWTBCSkItRUVsaGNTVmJOVUd6cHoyb0txUndrUUtGcm4wSWl0dlFHYVpxbDBMelRMd3h3dU55SU5wXzhWM3hxdG01ODlYdFpONGlTR1BPTzlFRnBJSkV2eU80OUE4dlVtMUZRSHVuWGw?oc=5",
-        "published": "2026-12-28T17:21:27+00:00"
-      },
-      {
         "team": 3,
         "category": "general",
         "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
         "source": "Football Italia",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYS1BY0d4X1R3cEg3ZzMzbHhORFNyM1ZSUF9KOGNxUnZ3d1Z2eEtuUXR4Mm5kTmtWaWhCZ1NtZU02Ung5UUw2a2RGOFA2Ny1Qb1ZIX2NqaWV5LVVQVU16UTBkMjY1NURDSG0tVFVxaGxHUEtDalFJcEZCR1puZlhNc9IBhgFBVV95cUxPUHFoTGxOV1hjWEhtZUxjOFdSTXVIMzEwNFUtaGswQVJNSmR6RlhaRElsSk5aTkdqTklRVk50WUJsaHhMVG1hMHZXZElxY2VLb1B0cVZaMTJobmZfclFDd0w5OEp3TUZmZG5RaHB4bVpXNGFxMzBUVW5RcV9Nd3pfVloxTmhiZw?oc=5",
         "published": "2026-12-28T17:09:55+00:00"
-      },
-      {
-        "team": 2,
-        "category": "general",
-        "title": "Wrexham Association Football Club",
-        "source": "Wrexham AFC",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMXFJeFVPa2JEUVhrdjFaNC1IVXE1WHBzakN1QTBsTDRMV1dKSTMzSWdXcTZrYVk1RjJLMUZxbmlKdzVXak5POXlSUlM4Y1V4SkNEU1dzSDBUbHIyQlVtZk40bndnRnYzS3lCM0FNTDZRMzVtZ0daQWlUOVRTNnYzRWJ6Um1GenJVcjBBbjRfNjNvOVRJeWJV?oc=5",
-        "published": "2026-12-28T16:55:56+00:00"
-      },
-      {
-        "team": 0,
-        "category": "general",
-        "title": "Tottenham news: Marmoush's performances 'not enough' - De Zerbi",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeXRhQlFpclNsNmFTRDlXU3U1R09fSG1laGZLdnJjWFNUUG5HUTZjVXZWTHRIYkN5dHRfeTJwb2NwRjktb3dIOEtZd01sM2E0eEZGWjlwRkVrYXJRYkJWVnBwUHpmZkZCS3pR?oc=5",
-        "published": "2026-12-28T15:56:48+00:00"
-      },
-      {
-        "team": 0,
-        "category": "general",
-        "title": "Spurs vs Brighton | Every word of Roberto's pre-match press conference",
-        "source": "Tottenham Hotspur",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUQyTm5lOV9NamE2Smhic01tejlNa0JsOTJkd1o2a3JCNmg2VzFUdm9vTWtRS1lZM3k4VmtpQVNsLUh4cGhtdHVXT1ZwM2ZHelJjaHlaYnU1R0FuejZBM2ROOU5FZWdDV1pBcWRDMUJqdlkyRlBDbEl4RTRuTWd2cTFkd2xzQXlYOHJIUG1QdUdWbmtnUkp3V081V2FSM3JES1ZMVnRaOWtqYVR1Z01UMjVyWQ?oc=5",
-        "published": "2026-12-28T15:41:04+00:00"
-      },
-      {
-        "team": 2,
-        "category": "general",
-        "title": "Wrexham lucky to have key duo at club - Jones",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jV2RrWTFzSnEtbXE0YVdORTEtcUZacDAwT0xObUdNcUtfa05QS0VvcVZnUW40THlhUHFBQjNRS2hlb1EyZlNqU3hJZXBMQmNfWmdDcE13c3c1ZXVhWmNEOE1sM1JCQlRf?oc=5",
-        "published": "2026-12-28T14:55:34+00:00"
       },
       {
         "team": 3,
@@ -376,60 +449,12 @@
         "published": "2026-12-28T12:12:43+00:00"
       },
       {
-        "team": 5,
+        "team": 1,
         "category": "general",
-        "title": "How to get Aston Villa vs Borussia Dortmund tickets: Champions League prices, fixture information, last-minute sales & more",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUm9qNUxSVHB1ZWhlR2JNclNzMkl3bkxCV3JTTWdQSDl6Vi1tX2RkX281QkVWTXAtRDJSVkdsX0laT0dGTEc5M0VFM3pxdzhhb3JQMVc1YVJ5VjNkOTVsaHdwWERZVm95ZHVLVDJQVUNtdlRRN2VRMHpfT0gwYmZwLWotYWZSOGstQXVLcXh2OXRFcXJYaXhSUUZWSV9aWFRBN29BUXhpdWRxbXM?oc=5",
-        "published": "2026-12-28T08:08:08+00:00"
-      },
-      {
-        "team": 0,
-        "category": "medical",
-        "title": "Spurs injury update: Marmoush, Tosin and Mudryk latest return dates",
-        "source": "London Evening Standard",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkpFS0RLUHlQWUJsSmlQc2t1T2ozYzNCT1M5a1pNb0VudHloT0FNV2RubDdLMGFDeHRFUHRma2VFeWxsWlhndmJ4N2t3QUczY2pONGw1U0hSSW9Sb29xOEtQM2ZXeExaMHFndG1pWUJPUnREcFJvN3JxNFhHZnJZZDdDeEtUaTd4UXFaTG5lbVpwckh4dUNGOTd3N0FPM3lWYzFiZE51aGVDX2YzaHBMcHBYU25MRExISFRxYTNVYkF5NkdY?oc=5",
-        "published": "2026-12-28T07:32:12+00:00"
-      },
-      {
-        "team": 5,
-        "category": "general",
-        "title": "Borussia Dortmund reportedly interested in rising Moroccan star",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2QyUVoybWo4ZnpUdGQ4Q3BLLXFUbjlDaDJYc0U2bVVpcFBDd2hOZzd6MTEzdnJNWE5wQ0F1ZEk1YjJfd0pkV19GMS1rR0FZLXBJNHZRdGtVeW1QM0tkMThxTUlxT25VVHIyYnFUeXRVcVhmSHdFaFF2eDFxSV9udGM3YnZQV3I3eFU3NElaVGZiaXBkamc0NWpXWFMyYXJGRGxldW9FUzZ2aW9HZjhCVVlB?oc=5",
-        "published": "2026-12-28T07:18:52+00:00"
-      },
-      {
-        "team": 2,
-        "category": "general",
-        "title": "Wrexham review of 2026: Play-off dream, Parkinson’s ‘job for life’ and THAT Rathbone goal",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnlVTDZmR2laNFlUekpYX2JUTXhNT09vdWZEX3FNUnBjbHlnV241N0dPTW05THpkWW9KT2dNOEJpYW1fZ1l3ek54cHNjTHFjSTRPVWdMcG9LM01PWDNGbktiRVJPTEozZk9zMXlFOGc4Z0NZWHpJLTQtWElVcWN3UzVjR1c3S2p1eTktMFhoUTUteWFvOUpfbWxPTnl6S1ktQ3dzMWZn?oc=5",
-        "published": "2026-12-28T05:58:58+00:00"
-      },
-      {
-        "team": 0,
-        "category": "medical",
-        "title": "Tottenham injury, suspension list and return dates vs. Brighton: Omar Marmoush chances, Savio latest",
-        "source": "Sports Mole",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeEs1ekczWEhFTkRlSndGcEhta01BRWZTakE0NlRvdUdSX3dlb0JyNkIzUWo0THBkd0piVGp2VU1zdEw3M0JmbHVUNDhfVWFYR2pXMFdEZ2ljc01Wb1lfVTRDWkcxRDh4QVV2WkRXQURHdXNOMHFwanJxZ3dLYmdCMW1SaElQYU9zdFlkeXN5ZFdFUHdMcno1Zkhjbjc0YTZiM3JDdzlpTkgzLWZZUi0zcEk5cjFneHNsLUpJaFlGODA1eTA4YnpFSkhVU0dhb19KQ2tSM1NveU5MaU9TcEdIVENpb09DRUNLSnpxZ2JsZ0Z4NE1Ha2Y4UFV0Zw?oc=5",
-        "published": "2026-12-26T21:00:09+00:00"
-      },
-      {
-        "team": 5,
-        "category": "general",
-        "title": "Borussia Dortmund reportedly keen on Croatian prospect Izak Jezic",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV29FRzJjRWJwdVVZU3ZEMjhQdFZIWjdldnEyMzNCMy1sRVFQenFxOE9LSTUwc284NGNBRXNPdllrWFh3OEVDOGJWQWpyWkdzSUtiUU5UMTh4c01hS05YVDQ5Nmh0U0RnZ2o0enF5S2x1WGpLUVZlM0FpcGFtNi0yRUMtY0h2dlQ4UU9UbkFpOWtRMUkxMjZKdHE1UWwxZ3NGWkk4MnNEdWhrRmRuUVZZcVgzMHNrMWxHVEQ2WjF1aXdQS1Nf?oc=5",
-        "published": "2026-12-26T09:55:59+00:00"
-      },
-      {
-        "team": 0,
-        "category": "medical",
-        "title": "Knicks vs. Spurs Injury Report: Multiple Rotation Players Out For New York",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGdIWHp1WkQ2NjNGdDBoVl9OSW9HNjVHeXdPWk55S3RSamlGSzVEcmRGSndmVTh3U0g5bzFnRjc0YXF1a1hqVnhQOXY2djBELXNBZm5uRGI0M0JzYThUNUJVVHhSU0F0RFo4OG1ZSDVUczZVVVFmaUJ1eEl2ekNiVFhKSDlvTENVYnc?oc=5",
-        "published": "2026-12-25T15:45:55+00:00"
+        "title": "North Wales football connection behind the world football promotion story of 2026",
+        "source": "North Wales Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkoyRW5LUHFZem52LU8xQl80TzZLVHJfTElJRU1GZ3JldDZrUVVDR2VodlktX2RGQkJqMk41R3hweWlvN1BGaHowWDFFMzEtYjZrdlR0YmFOYnlENUlsVlF2MnZfTUtnQW9SQ3JwenQ2ZWMwU3JYT2pBWU1iNGdkMzJCdVYzVV9iVHB3UEVNVkVfVlpkX3MzMFNSZ3hUOS1aUXNPMUp1N0pBd2FEZkZuSGw5QQ?oc=5",
+        "published": "2026-12-27T07:03:08+00:00"
       },
       {
         "team": 4,
@@ -502,6 +527,22 @@
         "source": "Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGFqQ1BDOFY2YWpkMHE2ZnlBUEM4R3J5bko5aEM4ZDRFWXlMM1ZMREpwLVZrN2gxSzctVDNWWE9aQXgwWUZVZjhTaGxETmFGWXhPd3lrdC1NNVdtazJ2amNFcXZwUE50bHdvX2libGZxWklIMlpwVmJSTHJ1Tm9BcjRrN2FwWVNEWDJubHBoZ19Hdw?oc=5",
         "published": "2026-12-22T11:57:00+00:00"
+      },
+      {
+        "team": 4,
+        "category": "bad",
+        "title": "Memorable UCL goals from 2026 | Real Betis vs Como VAR decision | Video | UEFA Champions League 2026/27",
+        "source": "UEFA.com",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGE4em5hMU0tY2FtRmx5amRWWlkwSFhsQ3FITGpHa0IwcWVIYnFreU1mdG1ESkFqSE1USmpjME5RMVJHTmRmd1pHT2E1d2p1bXNhZU5hY1RIWXJzR1BnTEE4SUdQSXRIcmR5UlJYS01yZF85QmQ0TjNBeUl3Sld6TklwbEt2Zk5ZQk1STWdkejYtOC11UGFSX1oxeFlzYzN6dzM4OGZlY0NSLW5DQjAxei1GSjlRLWM?oc=5",
+        "published": "2026-12-22T04:25:29+00:00"
+      },
+      {
+        "team": 5,
+        "category": "bad",
+        "title": "Red Bulls and Red Cards: 2026 Ends With Dortmund Dropping Out of First",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQlltV3NlcmNRanNIS1pfLURIdkhYVzE1R2RzTURXSnEzdWVJQVRfVzA4Mk5TTTFyT3FQSlVPREFHaGJNbHZJTlpNWV8wWHBqMmlVX3dKblJTa2VsS1AzNlNuY2ZhMjhoazNFd2xhSlNmOHU4M282cTVaWmR3aUhmSWhETnEzUms?oc=5",
+        "published": "2026-12-22T03:42:00+00:00"
       },
       {
         "team": 4,
@@ -584,14 +625,6 @@
         "published": "2026-12-19T20:22:00+00:00"
       },
       {
-        "team": 5,
-        "category": "bad",
-        "title": "Dortmund loss leaves Leverkusen top going into 2027",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDZWdE5RRnZYMUJpRk5GOEE5eDB4T1JSU1E5LXpVNHpJRF84a1dyTUg0cm9FbHNiQ3l3QWczMWdYajEyVTdlMzFxMXBTeG9WZk52bDZGcW9TVXpiS0VuSXlVM2QxWENJeG1DeFhkM3RzdEFfdnV0bUNoT0VCUFRhVkhkZUxEYS1CcWVvUkZJZDB5Q0Fwemc?oc=5",
-        "published": "2026-12-19T19:47:17+00:00"
-      },
-      {
         "team": 3,
         "category": "bad",
         "title": "Scott McTominay left bloodied by violent Napoli brawl as shown first red card of career",
@@ -656,14 +689,6 @@
         "published": "2026-12-14T08:00:00+00:00"
       },
       {
-        "team": 1,
-        "category": "general",
-        "title": "The Year in Review 2026 – Cymru Women",
-        "source": "FAW",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UaW9lSVpGNWEyc2JJeGJ6NUNodDlveGtnZ3l2MEJ0VzR3d3VkTUtBdy1jRjI4MmVvV3dqRkV3dl9qVmc4Z2RldS1oNXRJLUlYS0tkVWdyMUJDTEZGc0xSSEhKRjk4Y2VZS0hR?oc=5",
-        "published": "2026-12-14T08:00:00+00:00"
-      },
-      {
         "team": 2,
         "category": "medical",
         "title": "Wrexham Injury Update: Return Dates for Seven Players Ahead of Bolton Clash",
@@ -712,7 +737,7 @@
         }
       ],
       "ok": true,
-      "checked": "2026-12-29T01:49:43.143535+00:00"
+      "checked": "2026-12-29T23:31:26.402269+00:00"
     },
     "rest": {
       "name": "The Rest Is Football",
@@ -744,7 +769,7 @@
         }
       ],
       "ok": true,
-      "checked": "2026-12-29T01:49:46.415711+00:00"
+      "checked": "2026-12-29T23:31:26.725975+00:00"
     },
     "chrismd": {
       "name": "ChrisMD",
@@ -782,7 +807,7 @@
         }
       ],
       "ok": true,
-      "checked": "2026-12-29T01:49:46.714685+00:00"
+      "checked": "2026-12-29T23:31:27.097054+00:00"
     },
     "gossip": {
       "name": "Google News",
@@ -860,8 +885,9 @@
           "published": "2026-12-27T20:48:13+00:00"
         }
       ],
-      "ok": true,
-      "checked": "2026-12-29T01:49:46.754389+00:00"
+      "ok": false,
+      "checked": "2026-12-29T23:31:28.020939+00:00",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   }
 }
