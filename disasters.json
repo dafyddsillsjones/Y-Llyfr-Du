@@ -181,7 +181,7 @@
     "2026-12-20": "uOXHiAm53HE",
     "2026-12-21": "LP8VjgrvmFo"
   },
-  "checked": "2026-12-30T23:56:31.350233+00:00",
+  "checked": "2026-12-31T23:32:06.495217+00:00",
   "sources": [
     {
       "name": "Premier League",
@@ -221,7 +221,7 @@
     }
   ],
   "news": {
-    "checked": "2026-12-30T23:56:22.403880+00:00",
+    "checked": "2026-12-31T23:31:58.035821+00:00",
     "sources": [
       {
         "team": 0,
@@ -230,31 +230,137 @@
       },
       {
         "team": 1,
-        "ok": true,
-        "count": 2
+        "ok": false,
+        "count": 4,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "team": 2,
         "ok": true,
-        "count": 32
+        "count": 33
       },
       {
         "team": 3,
         "ok": true,
-        "count": 37
+        "count": 36
       },
       {
         "team": 4,
         "ok": true,
-        "count": 15
+        "count": 18
       },
       {
         "team": 5,
-        "ok": true,
-        "count": 44
+        "ok": false,
+        "count": 12,
+        "error": "HTTP Error 429: Too Many Requests"
       }
     ],
     "items": [
+      {
+        "team": 2,
+        "category": "general",
+        "title": "Phil Parkinson discusses Wrexham's progression as Welsh club try (again) to pull off the Premier League dream",
+        "source": "Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUnE2OWFwMjlEM2J5VDM3T0N3UDc5VG9LQy1BamNVWjc4eWtmaXFvRXFNcTVBT3A4YnpxZ200Q2FCTmw5SFcxOVVDd2NZck40QWdrOGFkaE9HN21QSmROXzZOalZTRzV6cF91bERRdnhMalBHMG1RcUs0ZDhDUlo0RTlTTmpfRUVXQ045RU5GTzhEMHJXdmZzbkxXQ0xNenNTcHlQOUIzaXdHS2E3MHR1dkJ5ai1lZTBHQTY0cV92ckFELWVzTGt6YjBuZ0VuMzFqMXd4Si1yVFBfa1FtaFNUdEJKNW5veV91SXBr?oc=5",
+        "published": "2026-12-31T20:45:03+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "‘A Lot of Activity’—Phil Parkinson Excited by Wrexham’s January Transfer Plans",
+        "source": "Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZl9wd01FbFhVaWVYSE1xVlVBa3hheEkwUmszWGhDUmMtRGRsbDZMOXZ6NVRmbVVERDZ0M3M0NUFWQWxwVHUybFp0YXpxQ2RjYWNRUW5zUFJfbmVlbGZ1UHZPN3M5MnNDTDM2TGdZaWZsSmdJa1hrOW1aMXdKWGhlQmVTaW42dw?oc=5",
+        "published": "2026-12-31T18:30:00+00:00"
+      },
+      {
+        "team": 4,
+        "category": "general",
+        "title": "From the NBA to La Liga: A Conversation with Real Betis Business Director Emilio García Duarte",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZU5GR0x1MDRNUmlaZG9tYndySXQxNmExeU5GbGxTNmtNSjV0UGhoOXg0dG1Xc0tlYXJLZHd0cDFVWU5xaUZzdTBmemhwbkN2TGlMYW1RdWZaelpLcmZGUVFWN0xLOFJsMmhFY1p5Y2NURWtDU05LMXE5dGx2c1hnRXhmaWNnRVZFbGNxd19jODctRWN1S3JBdld3?oc=5",
+        "published": "2026-12-31T17:21:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Have your say | What was your Spurs moment of the year?",
+        "source": "Tottenham Hotspur",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUt1VWItakRpMTB0dlV1LTV6UUxER2NfOXBydGtCOWIzM1JpSzZZTDJFQ0UtT2pkRUlMdGMyNHZZQjA4cWdFaElzd0hKYWhSM1YySkg4UmhiUE5BWHdXR2xFdjhxWnJSRmg2NFlyZFlMZEtPMTNZWGVHVWxTWlJ2N0dXTENHQnhrS0RXUldMRzVVb1g3cGpKMXhwM3lMZXM?oc=5",
+        "published": "2026-12-31T16:49:50+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Kit colours for Manchester City vs Spurs confirmed",
+        "source": "Tottenham Hotspur",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXRUUTRmWjZCUVZiQTU3R3VTVTFnQWozUkp2TkIyYjBfcG05NlB5Zlg3ZnhtaEJvZ0R6NDVmTlFSTEdjc0ZrU3hZZUdCX21uU0l0eVVqME4tWERBWGJNWjdpUEhXY2xiM3p5T05XTE83NzBVbjN4c08wdUE2OG9hMmZqVU1DVV9OaXJrRnc5OE1tMFVULS1hQ282M1M?oc=5",
+        "published": "2026-12-31T16:00:00+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "Wrexham Association Football Club",
+        "source": "Wrexham AFC",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ09vaV90X3JnQUNPdzBvU1U2NVMxTVhvZEx3R0xoNjAtMElLYzdvMUo5VG1CLTNxeFBGOHhnMU5DRWVXVllmRFN5aktPS0RzZlpvSm1CRmx1Uk5Ia1dzcWQtTjdzWHFkazRNQWhJQUxxZGJsaEpWOXdwS2NEa0RZRE5fNVg4cVZUV2YzUnptZmNDSURSUC1uaTNyampVM2dSdDdZ?oc=5",
+        "published": "2026-12-31T14:50:50+00:00"
+      },
+      {
+        "team": 3,
+        "category": "general",
+        "title": "Napoli confirm André signing: all the details. His first words: \"I want to leave an important legacy\"",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOXhQeFhMVmFuWmpLZDJaNWhVaHpSSWVWVGxuWUpTUEs4YldkdkE4TzQ2My1pbGV2Rnl4cnhYX2ItU1hTekxmMUpwMHREVm00eE43dW1kZnRldTh2eUZMU2VOS0NyRHVPeHVYZ0FqOTBsMXVrTS1JR1UzdVQ2VjZHUzNZelVaT2VrNmdERzA0dUg3NHBLWmlMdlQyc3ZlcU9yUDJXd0lUTkZNRFlxWUhEcm9zbzBBZk9yd0pPUmRwZmIwRmxnR0dSMEZPbzRPdFFMV1pSYTZVbFBaTHZBZXc?oc=5",
+        "published": "2026-12-31T14:33:28+00:00"
+      },
+      {
+        "team": 2,
+        "category": "general",
+        "title": "How Many Players Wrexham Can Sign During the January Transfer Window",
+        "source": "Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkptOGNpQ1pHS0VvLVZZdlNpcEZialRGaWhUQ3hzSHB0Mkxnb2lFS1dTTmtFejBFeVVvUTlMWWg3YV9Sd1NwOTNDb05qSTFEdFJsN1VYa2dTc1pLTDVXYUlGdUNpejdJWjJTcjdxaDhqUUtRTlpfV2xPSVBzaDVVdERPSHVSTUZya2k4?oc=5",
+        "published": "2026-12-31T14:30:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "general",
+        "title": "Roberto De Zerbi sweating over four Tottenham stars ahead of Man City",
+        "source": "Football London",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanktM3lGUTA3NzAtSHFDQ2JjMmlvSXdqVUk4ZERFd2pWZmdoQlhiZXVvQjlXdXVlaTZ3YWlqMEFSUUNSMWxGRjRLMVBQNEUyYUZudTRLYnJMb2x3eHU1UlJma3JaQ3NMRlJLVGZVaWRqclUwc2hlMEQxNWc4Zm9WSjQyYy1KM3FyWGZ5Ym54RVczWkxSVjBfeg?oc=5",
+        "published": "2026-12-31T13:39:06+00:00"
+      },
+      {
+        "team": 4,
+        "category": "general",
+        "title": "LALIGA EXPERIENCE 2026/27 - Sevilla FC - Real Betis",
+        "source": "LALIGA",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZXUyYktrcU9HNENEdTV3M2RCMjhOMldrTnBra3N3NVRPX1VxWXpOa1JZeTBVNVFJVVAzbW45VWdkQkZOUkpuaU0yQVFYNVA4LXJ4TDdmcnJJcFdqZHA5d0J4dzhMQ0lCRUpwRl9rcmZuR2FFaE9VWGEtWVVfTF93VmpJU1BIUGJlTnM2clJhczBubmFXVkhfOGVqaUE3cVB4aUM4elhnTFhOTDN0M3lHaXpTVHUzUXB3dWF6NC02S3RXcjQ1WF9jb3V5c29zMnZ0MlEyNUlpZ3Btb1I2NmlV?oc=5",
+        "published": "2026-12-31T10:15:27+00:00"
+      },
+      {
+        "team": 3,
+        "category": "general",
+        "title": "Inter eye Kabak 3️⃣ Juve moves, Napoli-Mastantuono: morning news☀️",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFBOaU0zR3k4dFNEdU9WQkVMLWZFWkE5VFlOVF9VZDZLLXJsREZKSUtJUk55cXp6QVI4VXRhQmE2ZUpYaXZVcm9kWGxaUG1LX2JGOFpBTWhNc3VJbzl5STUzY3VrM0VoOVhpRVhNX0ZvMzlNTloyNGZROTdXVVFxTjVBSl9NQndFM0lyN25kYw?oc=5",
+        "published": "2026-12-31T07:58:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Tottenham injury update: Tonali, Kudus and Savio latest return dates",
+        "source": "London Evening Standard",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaW1iY1ZrWUJibEFmTFQ0aVJZaWZ5OWNfeDl5Tl9ZSmpzaXV1UTJYZlpiSnhkd1RXN0g4eHJGLXNyVWdvU0ZRZ1Yzak5oZ1I1SUV4bENJT2RrUTVYdHFZSThIRkVGdm4zWXlZVWxpbWFfM3dZeGRSYnQ1ZndyVkdZNzU4WU5weUhHeDZ6ZnM3eWhDS0ViT2NfSGIwcXNDR3JhLTFmeWVPNjRmRUJjZFNVQkhLMnVma2NGaTd2WGh2UVY?oc=5",
+        "published": "2026-12-31T07:12:36+00:00"
+      },
+      {
+        "team": 3,
+        "category": "general",
+        "title": "Serie A lifeline! Napoli outcast Lorenzo Lucca joins Daniele De Rossi's Genoa on loan with €30m summer purchase option",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2otbUdoZkE4dUpUWlZGZ1ZsU3NqQlp5dEg3OGQ5ZkFobGVOYjlQRWV6UmhpREJUWWs1TmZYTkU0QjY0dEdBaTMxdGxkLWhpSXViS09kbkhDRS1fRXFvZS1iNWdOQlFTUzlEa3l3ZGlDTzY4SkF3TXNYblgwZklQYmlwaHRWR0ZZN2pTY0FGSjZPc2lIdll3OVhPSkM2TGdxMTRiUWE5OGRMWldnSWJj?oc=5",
+        "published": "2026-12-31T05:10:07+00:00"
+      },
       {
         "team": 0,
         "category": "general",
@@ -273,30 +379,6 @@
       },
       {
         "team": 3,
-        "category": "general",
-        "title": "PSV lead the race! Kevin De Bruyne prioritises Napoli exit for Eredivisie return despite late Paris FC transfer attempt",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUtWMDVBd0pXVDlaVXVfYnRYbEMzUzJ6N3F6eEswVkYtS2h3QTN5OV9hanI3V3UzZS1mdWMteGNyczRPR0RVY29uZDVrQkxTQkI5MnZabE91cmtoVFEzOHBJYjdpd3U5aUdKaWwzLWFfRnBwa3phZTdCaktQUjVZSjFJQWFremlNc0tMdmZ0amV2ZlIyOUN5SHdndWZmVlNSTzRfU0FHQVNBTUtjZDJ1ZGdsa2xnTEZaQjY2R2lpT09ROHR1?oc=5",
-        "published": "2026-12-30T19:18:41+00:00"
-      },
-      {
-        "team": 3,
-        "category": "general",
-        "title": "Official: Genoa sign Lucca from Napoli",
-        "source": "Football Italia",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4eFE5VGdrTjhBM2lPdnM4LTEza0dJZnhfN251czZiQ2x4cWF5a3NxWDBtX1lCejdySjBrSjFqQ0IwSVpJcjB5LXZBa3R1b1pHNmdZd2E4M2k1MlpOOEduTjR6em1fbjU5UC0tV3pCbjBQQ3NQ0gF6QVVfeXFMTXBZV0RHUk1uWjNqNVhTZ2Fnc0lYNXVTaXJ3S3QzX3BmY1BpaHE3RHNyb05zSVgxY2VTdktJdFhIRGNiREpFaFpLNWkwSElTb0lYbXVkQlk3bFE2azdhYmxEdmRjdWRTUEhnZ0FGczRWMTM5ZjNqNS1SWkE?oc=5",
-        "published": "2026-12-30T19:13:17+00:00"
-      },
-      {
-        "team": 3,
-        "category": "general",
-        "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
-        "source": "Football Italia",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjQXdkNDR3MlEzb0JuQnlnMjJnXzNtZzZuMi1PV1lnaVhMTWE3b2ZjN2xqVkhkZFJwY2lkcVlUY3FBbmF4S2tHLWtvc2wxMHFhblFvbWhUcEdZVXFTZkc0UUJKSlB0U001bFdKcWdSaE9IYUh0WjNVNtIBfkFVX3lxTE1EY05TbWUtU2YwdlRiXy16TGlxVkZiVHZfQUh0di1KZ0RZTF9nSFVVQzBZMHBiUnJyX2VFcFNrTDBZU1oxTjBpV0NsNU9INGJWYjFIeDN2dFVCTU1oQkJFRGtYaUhRZHkzWnJ1ZjV0ZEpLUWhGWWo2Y1VRZDF2UQ?oc=5",
-        "published": "2026-12-30T19:11:59+00:00"
-      },
-      {
-        "team": 3,
         "category": "medical",
         "title": "Napoli injury news: Buongiorno close to long-awaited return",
         "source": "Yahoo Sports",
@@ -304,12 +386,12 @@
         "published": "2026-12-30T15:34:17+00:00"
       },
       {
-        "team": 2,
-        "category": "general",
-        "title": "‘Very Hard’—Phil Parkinson Provides Wrexham Transfer Update Ahead of January Window",
-        "source": "Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0kycnptSjNhTWhjd0FfT1cteVl6NURPTlF1cjhROUd1WkRSWFpHVFRVc0N0M2lKaS1lLUpYNF9lTlJCOVRQTTNMNUxocWtYYjBaYmVnZ3RKWDBSWlY5ZWFvX2F4XzJLWXVHWk0tN1UyZC04akdOQ0xWRnBVcWxtbjIzcDFGdw?oc=5",
-        "published": "2026-12-30T13:30:00+00:00"
+        "team": 0,
+        "category": "medical",
+        "title": "Kudus, Tonali, Marmoush, Udogie, Savio - Tottenham injury updates and return dates",
+        "source": "Football London",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjk5MFozMGdVMF9rVXFsMWdkckJub0E0YXFGWGoyZEFiQ2d2cE1OOGhfbjQzdFNlWnN6SVpUNHFNalk1dEVQZ3E3d3AwUHVzQ3Y5MjJnX2R5dWdWdzhQNmlZaG1NRnZrQzMzTE9tbUxiNEpaeWNnV3M0OGMwekpCeW14WGR6eTc0WWFzOE9zdUEwbkFVWVdoMXhxUTdsQdIBowFBVV95cUxNTXFMMzVtVzRWbl8yZXlBNlNIMXNZV0xzNDNVbVNEdG4yY2VJQTdVcm1xWkd4SUgxNVNDdjhYYU5sQ3hFaWh2eU5GWUY4OVpyZEx1cGR3cnA2QkdoSWRiaHVrakdjYlhSWUZEdnZDWVN0YkpuZGVMYlQ3MDg2UXBVXzQzZnZTZWZQZDgtZVBsRVQ0R0ppQzQtM013M0h5YXVKY0J3?oc=5",
+        "published": "2026-12-30T11:30:55+00:00"
       },
       {
         "team": 5,
@@ -318,22 +400,6 @@
         "source": "Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVE2ejdrYWsyc0VzM0lzT3c0a2hTX2wyajZnTUpfZjh4YVpaSzNxeWRoZlp0aWJFRHZ1QWNMRHdDQ1hKTDhxc0NNQmZZRWV0NV9wbmE5RGs1UlJmdHZVVHBwQnRWZU10VnlkMmtGYmUwaml1ZklkSmExdzJRaDF0V21vejNLcWtKNk1aUklQclpydw?oc=5",
         "published": "2026-12-30T11:30:00+00:00"
-      },
-      {
-        "team": 2,
-        "category": "general",
-        "title": "Watch Wrexham vs Blackburn Rovers live today: Who is broadcasting the match on TV and via live stream?",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTFwZk9aLWJnN0hJVk1JSWJIaGxScXVvV29EekNUQS1yZGlfNEhLUUoxYkxRSWFNczRHT1ZlcU1tdUZfYUtweGxnQkZwcTJnVTN4MndsR0VrWU55QnlJODdQMU5sM0RLdTBoYmdjaFduUTNCQ1Ewbk1KZk5ZTHpTdk0wNWJjcUxtU3FmcGRkcE9iZFY1R2IyYXlGQ1B2eVBwN3BYZk1aX3NPVzZ2UzlSYUlmdzltQQ?oc=5",
-        "published": "2026-12-30T10:59:14+00:00"
-      },
-      {
-        "team": 0,
-        "category": "general",
-        "title": "Tottenham Hotspur 1-1 Brighton & Hove Albion analysis: De Zerbi's side lack killer touch",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV3daYW1xSTRpd2YwRXZ1SkFFeEZYR0xnN3dqWkY3OG0yX3dJV0l5eVZ5U3ZNUGFma2lMVVVmZXhpek52UXY0WlNPQ0lkMWpHd0J2U1VXOVdYQW5VUnlmdXN6U0tyRmhvOWlPRjVEcUtfdnBPM05CMlJyNEVLM2FkZTN4WldGckRFLUtZaW5VODNtZjBveUg1UExqTC1HWFBXU0xqcS00R25peGtBMnowVFVhajlRWGlVbnRRVGVkd1BTVGMzNG9qS2UwTlljc2VWMmdCYnJHNVk0Q2xCTUdBMHdB?oc=5",
-        "published": "2026-12-30T10:47:11+00:00"
       },
       {
         "team": 5,
@@ -352,14 +418,6 @@
         "published": "2026-12-30T10:31:00+00:00"
       },
       {
-        "team": 2,
-        "category": "general",
-        "title": "Wrexham continued their top flight push - and gained more FA Cup glory!",
-        "source": "North Wales Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1NCb0VWam5oaDVFQ0VaZWpUQlJsNFdGOUlyNERka3NWUjN5UnZhaU1nMUk1RG9PbHZNMWVfRGFtLS15dXE3UmJKNTFnX3hLSktzajlnZVg0bVlEZWFTbFJaRDV5cXdOLXd3WkFpR0ZNdFhPV0pnc2d2aExOQWtGUFQ3T3RSWGVYT1l1T3l3N3NXd2lRZFhhOXFn?oc=5",
-        "published": "2026-12-30T10:16:13+00:00"
-      },
-      {
         "team": 5,
         "category": "general",
         "title": "2026 in BVB colours – part 3: joy at Schalke, vs Real and in virtual final",
@@ -369,43 +427,11 @@
       },
       {
         "team": 0,
-        "category": "general",
-        "title": "Tottenham Hotspur transfer rumours: Gloukh, Gakpo",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTjAwR0ZacU5ldExGeVN4MDVaZkFEc0ZDeHpYNjZic0dCdERoUWFucWJfQmY5cXdYVkFCUGVIMzBxUk9DbEFqZUxyVjdVTlpUWTZXQkJfNnZHN2R3VjlKWTNKb1Y2Nk51bURCN3NNZ0hKQWx1cnc3anJuMjQ3a2hBd3B1a3FzQVFZRUJsRlUySWNsdTlBcDQ4a0tYNWhtblk5X0l3T3dCT21YY2o5WnpGZFJqTTNIeGVIWkg0TGFtaEpKbkpuM3FKaHVTOHhXZHVsZEhDSjA2UlhCQmtuaDZFQjZEU0ZuYVlvQVJkU1JvTGgyZw?oc=5",
-        "published": "2026-12-30T08:27:50+00:00"
-      },
-      {
-        "team": 0,
-        "category": "general",
-        "title": "What Piero Ausilio will give Tottenham and what it means for De Zerbi and Lange in the transfer window",
-        "source": "Football London",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0Zpa2pDbDQ4MXV0YWp1TUx1Zl93WlNnVXRBX3F2bHczREZLeVpRbWxLOF9McEswZm5pMzdOaExXSWxhMGZvaEpTUTZMYmdjRUhNLVJIVHZER3R6Tzg0RUE1NzBBbXQ2WUdJd0JRSzRyZXFnbHBsV0tFUmNTeUdQNVdVWkJkR2FmUkx2WEhLMUZTN1pmb1pLcVBRZDB6dHM2ZEFQRnRPNVdDN0daVmtn?oc=5",
-        "published": "2026-12-30T07:00:51+00:00"
-      },
-      {
-        "team": 2,
-        "category": "general",
-        "title": "A ‘rash’ red for Broadhead and how it will impact Wrexham - The Athletic",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHZid0tua09rdlphVnc4Rlh3Zl9EY2VkT2N1bDQya3N0V3IyQTNxUkRUeGw3OW80c2I2Qzg0MGJ5QXpzN0ZtMEc0YWZqWUVnVTVaTHktMVY0UDZOeDJHMzdQd2lDRFNYY29FQnlMRnVKeXpIQVJib0Z1UmdrT2F4MVNMNEJzdE5xVmp2ckV6YWxOOVU?oc=5",
-        "published": "2026-12-30T05:43:09+00:00"
-      },
-      {
-        "team": 0,
         "category": "medical",
         "title": "Spurs injury update: Marmoush, Tosin and Mudryk latest return dates",
         "source": "London Evening Standard",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkpFS0RLUHlQWUJsSmlQc2t1T2ozYzNCT1M5a1pNb0VudHloT0FNV2RubDdLMGFDeHRFUHRma2VFeWxsWlhndmJ4N2t3QUczY2pONGw1U0hSSW9Sb29xOEtQM2ZXeExaMHFndG1pWUJPUnREcFJvN3JxNFhHZnJZZDdDeEtUaTd4UXFaTG5lbVpwckh4dUNGOTd3N0FPM3lWYzFiZE51aGVDX2YzaHBMcHBYU25MRExISFRxYTNVYkF5NkdY?oc=5",
         "published": "2026-12-29T22:16:46+00:00"
-      },
-      {
-        "team": 0,
-        "category": "medical",
-        "title": "Spurs team confirmed vs Brighton - Tonali, Kudus and Udogie absences explained",
-        "source": "Football London",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGhqVXI2WGQ3dmpoMnpJTERJU3F6bnp5OXZyWFJIVjNlUlFVNlg5OTBvaVZCY1R0WUpqaUpWOWNUM3gzRlNLeHlFMGt6VXlZc0NRZGNoNnpQMWVVbHpsOWp1a2VnVmNiUW92NDhMSWpwRmFhZVJiM3kySXJmcEdkN2RxRGNOc1NhQVRpRnBQbThoZWxmZlZYWV9EckZiYkVfcExRRTRwNHg5SE1KZ1k5Mw?oc=5",
-        "published": "2026-12-29T21:41:13+00:00"
       },
       {
         "team": 0,
@@ -424,14 +450,6 @@
         "published": "2026-12-29T20:35:39+00:00"
       },
       {
-        "team": 0,
-        "category": "medical",
-        "title": "Triple Spurs injury blow as De Zerbi explains absences vs Brighton",
-        "source": "London Evening Standard",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGNvTUpqRzlfSzcya3dpUW85dEF6b2ZDQlprZ09qSlQ5SWFSbU1VNzdwWFZiUU5Hckd2ZElscjFoX1ZJTEtVeDFTLXA1b0xWa0NmV0pkOEdQQzFWSVpaZ0pyVDdpbk9KSXRhcDZxd05Ddzl1cG5ONFRDckVjanJaX3RFNFAyMldBZHljaUVHSk45Yi14dXJmdUpLOU41dWdy?oc=5",
-        "published": "2026-12-29T20:28:16+00:00"
-      },
-      {
         "team": 2,
         "category": "bad",
         "title": "Wrexham's Nathan Broadhead sent off for reckless challenge on Blackburn's Yuri Ribeiro",
@@ -442,26 +460,18 @@
       {
         "team": 4,
         "category": "general",
+        "title": "Real Madrid vs Real Betis - LALIGA FC FUTURES",
+        "source": "LALIGA",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenJnSEJJM3BxaU5KSWZaYnJjU1B4Qml0S29KWVU2QVJEZ1g3Y0h0QnJGb3hDZ1lZZFFEYWNaMnA2dmYxUTRXcFFmdzZ4QXBDN3pJX1Z6dzFGMEJrZjVSMUd1NnFxX2R1d2k5RXdkMzVMTk12VGhpdm5xLUlGOWtTVU4wZm5vRTJqVVRPaDZqaUI3cXA5T0JGTDB0WWxjamk4dHJIbS1JZ3JyeGZwZWJwT0tMbk1HVXJudENHdjNLMA?oc=5",
+        "published": "2026-12-29T08:00:00+00:00"
+      },
+      {
+        "team": 4,
+        "category": "general",
         "title": "Aston Villa - Real Betis team comparison | Teams",
         "source": "UEFA.com",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpVzNNeWhKbnNycFljQjB6bUVpYkJlS2pEQy1aRmJQWDQyTS1lZVlRR0ZTWWJpeFV2MDcyLXctTnMxTlMwaG85c3JuRVk2QkVhYWNkRl96WTBla0J0Tks4LWlYSm1CdXgzQ3J0RXNla09peTlLRmZqdERR?oc=5",
         "published": "2026-12-28T21:12:55+00:00"
-      },
-      {
-        "team": 4,
-        "category": "general",
-        "title": "Real Madrid open discussions with Betis over loan move for 20-year-old forward – report",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUJ5N1pwRi1GTlFMbERaMjVpbi1NZHJRQWlPOHE1NkdVT0tFN3g2VkpRYU9NNHRxcnJESlA0Wl83TUF3RHNsZmpiWmx5bEVXQzF1Qk9Sbk1CNUZqckE2bnhvWDdzLVZOOHN4SURuOV8ySFBaMko2U3NPcUwxbUhZbzNvc1ZRNHd0Ylo3dTQyNmpHNUVQ?oc=5",
-        "published": "2026-12-28T12:19:00+00:00"
-      },
-      {
-        "team": 4,
-        "category": "general",
-        "title": "Real Madrid enquire about Betis striker",
-        "source": "Goal.com",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWjM5Y2pINlp4WFFhYy1PYWFTa05udk5WTTRIY0hFeW5semx3LTdFYWc5SVRKT3ppZlhnWmt0ZGo0YVdNUXFMZEJHWExxazNXQ0xCY1VDSG9aeU9wZjdmbmJ1QVJVZjc4TW9tMm9ZSHZaVnhhMnFDOVVhVDRiT2poYVJkMEV2a2VGM3pObkNDMjhRUQ?oc=5",
-        "published": "2026-12-28T12:12:43+00:00"
       },
       {
         "team": 1,
@@ -470,14 +480,6 @@
         "source": "North Wales Chronicle",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkoyRW5LUHFZem52LU8xQl80TzZLVHJfTElJRU1GZ3JldDZrUVVDR2VodlktX2RGQkJqMk41R3hweWlvN1BGaHowWDFFMzEtYjZrdlR0YmFOYnlENUlsVlF2MnZfTUtnQW9SQ3JwenQ2ZWMwU3JYT2pBWU1iNGdkMzJCdVYzVV9iVHB3UEVNVkVfVlpkX3MzMFNSZ3hUOS1aUXNPMUp1N0pBd2FEZkZuSGw5QQ?oc=5",
         "published": "2026-12-27T08:00:00+00:00"
-      },
-      {
-        "team": 4,
-        "category": "general",
-        "title": "Liverpool working to appoint Real Betis sporting director Manu Fajardo as technical director",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTFDZW1IeEFiRjZ2TUx2T0JhS2lqTE1fLTcxRVoxQ1dTWlhJSmx4eVJMYmt4a3FpSkFYN1lYUjN5OWRBQ09NLUtUSlVpMTdzSkFzb1ZrX0RsWG9NSDRqclNoQlpuLV9rczdmdTBfbjc1QnlYTjZtM25kVTBLaE9lOUxjLUJTS0plS2xJWnJfdTJjNlc3alFn?oc=5",
-        "published": "2026-12-24T18:43:00+00:00"
       },
       {
         "team": 0,
@@ -686,14 +688,6 @@
         "source": "FAW",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLUHBXYWlDcnZ1czlMSnJDWEJXUWZEcHZDY25jOVNvUTVfZU9CTW9UOXRDUkIyZndMLW1MRWFrTEE2Y2tHbHVyU1hIWEl4ZHRseF94Uk5rTW01ZkpEX29ibmphVVFNYUlV?oc=5",
         "published": "2026-12-14T08:00:00+00:00"
-      },
-      {
-        "team": 2,
-        "category": "medical",
-        "title": "Wrexham Injury Update: Return Dates for Seven Players Ahead of Bolton Clash",
-        "source": "Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjE1SEtOWHJYZ3pibkl5QkNLQnN2TmFDV3NMLThtNDJ4SjhnRzZsOXBUQjN5dm94R205QWJSODJrOFhZbkVyazNZMm02RGRuTEZxb3lvODEtSjAzNE5Fa0ZhOEVHQWNZbzZrVkotRGhyTmJaS01CSW9wbmhuRVpMWGJZcmZMaXdx?oc=5",
-        "published": "2026-12-10T08:00:00+00:00"
       }
     ]
   },
@@ -702,6 +696,12 @@
       "name": "Y Coridor Ansicrwydd",
       "site": "https://www.bbc.co.uk/programmes/p07jh2vj",
       "items": [
+        {
+          "title": "Malcolm Brên Enfawr",
+          "published": "2026-12-31T11:00:00+00:00",
+          "link": "https://www.bbc.co.uk/programmes/p0pwpl87",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwpk24.mp3"
+        },
         {
           "title": "Osian Roberts: Como, Cesc a Chymru",
           "published": "2026-12-22T17:03:00+00:00",
@@ -719,16 +719,10 @@
           "published": "2026-12-10T11:05:00+00:00",
           "link": "https://www.bbc.co.uk/programmes/p0psgqzp",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psgm53.mp3"
-        },
-        {
-          "title": "Jab jab, bang bang",
-          "published": "2026-12-03T11:00:00+00:00",
-          "link": "https://www.bbc.co.uk/programmes/p0pr6t5v",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr6smt.mp3"
         }
       ],
       "ok": true,
-      "checked": "2026-12-30T23:56:21.088000+00:00"
+      "checked": "2026-12-31T23:31:56.568986+00:00"
     },
     "rest": {
       "name": "The Rest Is Football",
@@ -760,7 +754,7 @@
         }
       ],
       "ok": true,
-      "checked": "2026-12-30T23:56:21.571767+00:00"
+      "checked": "2026-12-31T23:31:56.778016+00:00"
     },
     "chrismd": {
       "name": "ChrisMD",
@@ -798,11 +792,71 @@
         }
       ],
       "ok": true,
-      "checked": "2026-12-30T23:56:21.904361+00:00"
+      "checked": "2026-12-31T23:31:57.206492+00:00"
     },
     "gossip": {
       "name": "Google News",
       "items": [
+        {
+          "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-31T21:18:09+00:00"
+        },
+        {
+          "title": "Football gossip: Scott, Nusa, Ngumoha, Cvetkovic, Welbeck, Delgado",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYkUzOS1CTk5YdG1ZcnpFVWV4Zzk1eVlEMW54dGxCZ3Z2TkxiQjlLWWNzdHVveDBSMUl6Z2RFc0ljVXBKNmNRYnVYUU1kRUUwSGJ4aG5oYVp1djljT25kazNVUGJ1a0di?oc=5",
+          "source": "BBC",
+          "published": "2026-12-31T20:39:11+00:00"
+        },
+        {
+          "title": "January transfer window 2027: what every Premier League club wants",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-31T20:36:00+00:00"
+        },
+        {
+          "title": "January transfer window 2027: what every Women’s Super League club wants",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTF3ZV94UFNIZjd1eG9KRVBzUFBwYVFsMmZ3bU5TY09UaXlkdnBoVXA0THVYcm8wRlVncW9jQzN4ZC1tR1NPbmk4VzhVUWVNelg0Zk1uWlNtTlJtV0RwRjNnQkRWR2lyN2NlQnJjWS1PV2FDZkE2aGNiUVc5cEZIWEV1RVc0bjAzVHd4T01YZEQ4VmwwdmVueEVRclpNU2JHaVVBV3ZWUDZaekR4S0c1U3lsSkVxWHFBSnBuRmFJTFVqZw?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-31T17:50:00+00:00"
+        },
+        {
+          "title": "Transfer Centre LIVE! Football transfer news, updates and rumours",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-31T17:43:26+00:00"
+        },
+        {
+          "title": "Newcastle transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQektvRWxpTEZNU1Z4Yi0yOVJwYWdTc2hzbDFYT2I4eGhBVFEzQkNpTzFmUTgtRFVDQ2xfRTFaTldaQkFHblNjd0xmSXAybWpyNHFYaC1TbFppNV9BZDJ3SENqSVlDY1NIclNwTE85ZUszM25MeWZ0eTlrOWxXWDhOdEpDcEVxVDVjaU5tbzNkR085c1ZmMGduc3gybVdZMHgwUmxIR29aa3oyWEJxd2RrYzZoT19ub01CMktIWGFLYS1fUURieGtqRVJLMFAwME1UZ0Fhd1AwQW4xbTIycUJmWjRCY3B3RmtPS3NPLVB2Zw?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-31T13:02:59+00:00"
+        },
+        {
+          "title": "'Make or break' - Championship transfer window preview",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50VllXWEN3T0NSU0dqQjRjNVpjS0o4QjhzOHJDWUl5TzV5LVl1UXJxV1g2SG8xX3pjdmZmNWo2U2ZsamtIdDgwY1Bja3N5WHFKcFhUd0pheG9adXpOY1hvaHl5ZldnenJx?oc=5",
+          "source": "BBC",
+          "published": "2026-12-31T12:49:00+00:00"
+        },
+        {
+          "title": "Hibs' Owen Elding linked with Bologna as new TV deal agreed - Scottish gossip",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Vl9taXA1UHc2d0xhNFllQlc5ZWhNV0hMLVN1NUxiT1BzM253WTNvTVBIVUJtT1ktel83ZHFVdXRyX3B5MDEzcmhPM2NqYjZmQ3RNSm5TakxvVUh3NVBEakFuekgyUDhp?oc=5",
+          "source": "BBC",
+          "published": "2026-12-31T09:18:11+00:00"
+        },
+        {
+          "title": "Liverpool transfer rumours: Frimpong, Mac Allister",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ra2NJNlJKT1dYeUZVTTAwekE5dTFKSlBnUU5ESnY2YUtSTV90MUM5OGJFTVRKa0FkTk44UU0xUkkyUUtvc3VoMi1vd1NGa2JpYTNHdzlnQjB1LXZqMFFpMXlHejlDTUJK?oc=5",
+          "source": "BBC",
+          "published": "2026-12-31T08:02:15+00:00"
+        },
+        {
+          "title": "Manchester United transfers: Marcus Rashford's future & signing options",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ibnA4X1Z5OVVManpDV1BLZlhmQ05IZm9xTUpLVnhuTWJqX0VxYjhMN2t1LTZwVi1CVWFBVkpORjkzdzVkOEpDek92NF82QlYzbmpyTVFYWV9HamxGdE5kRmljMUt6NDhP?oc=5",
+          "source": "BBC",
+          "published": "2026-12-31T00:08:49+00:00"
+        },
         {
           "title": "Arsenal encouraged by RB Leipzig to wait until summer transfer window for Antonio Nusa - Paper Talk",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV0VJTktKVFA4eG8wM1JrY3VLRUNEbFNZZllSUEl1aXBDUkI1ZjRUcXFHcElnRDZIa1pqc0RYQXNYOHpIbTZPSGpXMFNhcE1ELXBpNm1CR3RUY1RRRXg2V3JqT3dTcEhUWEE2U2pWaC1JZ1AxaXZPbzl3V2lsR0dJaGtwNlQ2bDBsQ0d1N01ScWRMZGkzWW5sMWFpeW5iSEg3SnYya1FHU1VLVHVGcThhOXcxSXhmcVRUMk5uSFhZM3hmZ3Itd1dWSWdncjNsVkM5NzdfaExTVk1KelhmdGFBR2N0MFFmazA3dGVETGduTEpGajA?oc=5",
@@ -810,74 +864,14 @@
           "published": "2026-12-30T23:29:22+00:00"
         },
         {
-          "title": "Football gossip: Matanovic, Araujo, Frimpong, Thuram, Ait-Nouri, Bellingham",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91THpubUc4em1GNEExYndUUFdtV2tISnZ3NDRra2wyOWY5WE5LZ0NfSnZMal9XWG5kRUt4UE9ZS1poUGc5ckdZRDRZTC01UVJIYVFtQTZTVWVVMk5KSUFGUTROVUVXS3R6?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T19:11:08+00:00"
-        },
-        {
-          "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGZrdGh3TVRURzB6VHZOMzh3UWlyN3ZRMWNoMVIxb1UtVE84a1Y0cmY5dlpPTEIzZEpzdVhnRFVneUNyY3ozY3FXYUpGRU5SRE9XX21kUjdmeWE5UDhTcmJDTTJyYm1vTi1NUTVmcVBjOFY0bEU2R09JbEN5QVFkZGlPbXVtUG1pNmp1cnpMU3Q?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-30T18:42:00+00:00"
-        },
-        {
-          "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
+          "title": "Mauricio Pochettino issues Man Utd transfer update",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaXlveXRWU3dWTXUwQTJlU0s0Zm11aHloWU41NUlLRklNZ1E5Z3dtRVVQWW83UGl5b0lhWW1qWVBEUFIxalk3Zm9ETnJwYkpBVmtyWU52elh4ck9salA1LXhoVVRRVXpjSl9wa3ZkY0FhdTM4Qm9jOTlEb0E4b01hWUtENE90bTEtNV81WjA0U2Z1VjRjUGVoV2VRNVMzZGwyZTRKcGZUUXRsamE1NGNRX3l0cXNDSl81QWlIR2toMnItaEdrcHNURUg5VUp2SW9QQ0plZ0FFajZIdDZ1cF96VjBjdw?oc=5",
           "source": "Sky Sports",
-          "published": "2026-12-30T15:55:10+00:00"
-        },
-        {
-          "title": "Transfer Tiers: Wide forwards – Our experts pick their Top 9 options for the 2027 winter window",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUhBY0VvdDN6cUFiSXVpd1d5TVZfV3NvaWxXdEp4X2VJd2hwSl9BVEM5bFh5VjZHX3dEbnVzZFpOalJqZ0plVzBFdTJOT0VqUDRad3hyZjNaTlZ0XzVaYm9GdjJWWnlCNXBVUjVhSE1ydUtlR3RxMmxOa2NIeEFTazMzNEREOFppeHlzc3ZFMWxMQW8zNnppQ3ZjTWtMRHBhMkF2YnpPYmdLUUxVSVY3MU5oZw?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-30T13:46:16+00:00"
-        },
-        {
-          "title": "Transfer Centre LIVE! Football transfer news, updates and rumours",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
-          "source": "Sky Sports",
-          "published": "2026-12-30T13:13:08+00:00"
-        },
-        {
-          "title": "Cardiff's Moylan living the dream amid transfer talk",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMVBjd25oYUNiWTRPT3ZyYTVLdFpVYUZEd3RvaFhkeG1xVHdWODN6a0c1Sm84Z09GQ0dBSmJmR3RwOVRzOGtpamo2T2NvbkJDUF9oYjNGTzVIRDR0OXRXTC11eHhUNlRW?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T11:15:08+00:00"
-        },
-        {
-          "title": "Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3h4Z0lUOUN1emVYVTI2SXlXXzh0MG5GUFNHWVE4bFluS0UzYU5nWmE4aVlsNnlaUlk5bUw2TlpsdU44QmYtY1BEOExjRXdlOW9xd3lDVlBKWWZmZVllNWdxdWlYS2oyYzd5TFExTGdBeGxaNnQ2YWlnSUM3d3hLOTdfMEM4ZVJHRkQ3SWZDWGtMVkFoS0JUSnA2Skp5ckNRd3M5NDgtUEpJd210UWw0a0NtUmNqS0o3RFZtYVlXZ1JxQUJZelZtZVVrWngwNmJmWFh0bmJwc0huR2psVVdiYy05VW1rYU1Xd0o3eTN3?oc=5",
-          "source": "Sky Sports",
-          "published": "2026-12-30T10:22:28+00:00"
-        },
-        {
-          "title": "Scottish Gossip: Nicolas Raskin, Paulo Bernardo, Arne Engels, Hicham Mahou",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pYzJZLXM0N0hYVnhXR3hIbWdad0VGT1FDQXh2Z1M3d09obmxtaTVoUGx6bDVNYlhEU3F0UDUzXzl1TEQ4d2ZfOFFfUXpvTUlMQmRjVDJBWmluQ0lNckc2b1kyZnRfdVZI?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T09:43:08+00:00"
-        },
-        {
-          "title": "Liverpool transfer rumours: Cody Gakpo",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xalNOQXduRmVDNm9tNlNMT1U3TE5YcUZHalRIdWE1bjc5RzJTQnVCZjU3WjdPbWlzMExqN1JwUTQzVWdVaUdtbzdMa2JZQWdzUHdreHAyMFBYdDBUV3g0dDBxNUVFNlVa?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T08:53:44+00:00"
-        },
-        {
-          "title": "Fulham transfer rumours: Vitor Pereira",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZbDZxR1lMWml3akNHT1JDTE9iMDVxVVZadjgyZEVKLVNEeDdMMHdGTENQZU10Z1diTl9OQ0JjYjF5RDcxWm1wOXgwdkdoS19aWVNVQVoyb1lpX3p5VjY1a1piX3pDZWJL?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T08:44:20+00:00"
-        },
-        {
-          "title": "Hull City transfer rumours: Fabio Carvalho",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13RXVKNFZSMThoMkhDNk5CdF9CWTRxOWEtUkdKdlFVTDBSYWxqdnVnYmkySUFhMnMxLVhHWFlHQTE1dktRb0pyRlllZjIzM2laT3V2N2ZMN3JlWXZZVWRZQTlsOWZMWC1z?oc=5",
-          "source": "BBC",
-          "published": "2026-12-30T08:42:50+00:00"
+          "published": "2026-12-30T23:15:38+00:00"
         }
       ],
       "ok": true,
-      "checked": "2026-12-30T23:56:21.976022+00:00"
+      "checked": "2026-12-31T23:31:57.268490+00:00"
     }
   }
 }
